@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -e
+cd "$(dirname "$0")"
+if [ -L .git ]; then
+    exit 1
+fi
+if [ -f .git ]; then
+    cat .git > /dev/null
+fi
+python3 -B -m unittest discover
