@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dns-name-text-check"
+version = "0.1.0"
+description = "Check one absolute DNS name in master-file text for escapes, label size, and wire length."
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["dns", "domain-name", "master-file", "escape", "wire-format", "rfc1035"]
+
+[project.scripts]
+dns-name-text-check = "dns_name_text_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/dns-name-text-check"
+Repository = "https://github.com/bde-labs/dns-name-text-check"
+Issues = "https://github.com/bde-labs/dns-name-text-check/issues"
+
+[tool.setuptools]
+packages = ["dns_name_text_check"]
